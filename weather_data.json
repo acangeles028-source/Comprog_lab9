@@ -1,0 +1,89 @@
+[
+    {
+        "timestamp": "2026-04-23 20:58:55.252767",
+        "city": "Bulacan",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f0d0ae04a01a5e1"
+    },
+    {
+        "timestamp": "2026-04-23 20:58:55.980906",
+        "city": "Bulacan",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f0d0ae4c9514cb5"
+    },
+    {
+        "timestamp": "2026-04-23 20:58:56.738564",
+        "city": "Bulacan",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f0d0ae98c6befbb"
+    },
+    {
+        "timestamp": "2026-04-23 21:04:11.237934",
+        "city": "manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f0d1296ec5cd75a"
+    },
+    {
+        "timestamp": "2026-04-23 21:04:12.258445",
+        "city": "manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f0d129d39ac1b46"
+    },
+    {
+        "timestamp": "2026-04-23 21:04:13.391045",
+        "city": "manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f0d12a46e0cc8d8"
+    },
+    {
+        "timestamp": "2026-04-25 22:48:18.506127",
+        "city": "manila",
+        "forecast_date": "today",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "temperature_min": "N/A",
+        "temperature_max": "N/A",
+        "condition": "Ray ID: 9f1e25dcb8ef5112",
+        "wind": "N/A",
+        "humidity": "N/A",
+        "pressure": "N/A",
+        "visibility": "N/A",
+        "dew_point": "N/A",
+        "feels_like": "N/A"
+    },
+    {
+        "timestamp": "2026-04-25 23:02:39.117414",
+        "city": "",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e3ae0ef631b4e"
+    },
+    {
+        "timestamp": "2026-04-25 23:02:39.762527",
+        "city": "",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e3ae4fbf93d5c"
+    },
+    {
+        "timestamp": "2026-04-25 23:02:40.381096",
+        "city": "",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e3ae8cbc4e8a8"
+    },
+    {
+        "timestamp": "2026-04-25 23:10:39.367668",
+        "city": "Manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e469a8e3d8986"
+    },
+    {
+        "timestamp": "2026-04-25 23:10:40.004904",
+        "city": "Manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e469e9f09b5d7"
+    },
+    {
+        "timestamp": "2026-04-25 23:10:40.634053",
+        "city": "Manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e46a27d105112"
+    }
+]
