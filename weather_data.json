@@ -85,5 +85,23 @@
         "city": "Manila",
         "temperature": "Enable JavaScript and cookies to continue",
         "condition": "Ray ID: 9f1e46a27d105112"
+    },
+    {
+        "timestamp": "2026-04-25 23:20:52.477479",
+        "city": "Manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e55929f424ee2"
+    },
+    {
+        "timestamp": "2026-04-25 23:20:53.126216",
+        "city": "Manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e55969a8f4ee7"
+    },
+    {
+        "timestamp": "2026-04-25 23:20:53.778246",
+        "city": "Manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f1e559abb9a2812"
     }
 ]
